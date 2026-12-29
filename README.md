@@ -13,7 +13,7 @@
 
 | Member | Modules Owned | Responsibilities |
 |---|---|---|
-| [Member 1 Name] | Income & Expense Management, Transaction History | App theme and shared widgets; add, edit and delete transactions; form validation; transaction list, search and filters |
+| HANI ZAFEERA | Income & Expense Management, Transaction History | App theme and shared widgets; add, edit and delete transactions; form validation; transaction list, search and filters |
 | [Member 2 Name] | Financial Dashboard, Financial Analytics & Reports | Balance and totals; recent transactions; charts and monthly summaries; PDF report export |
 | [Member 3 Name] | User Authentication, Monthly Budget Management | Firebase setup; registration, login and logout; profile screen; Firestore structure and security rules; budget limits and warnings; named routes |
 
