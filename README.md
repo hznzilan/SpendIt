@@ -6,7 +6,7 @@
 | No. | Name | Matric Number | Assigned Role |
 |---|---|---|---|
 | 1 | HANI ZAFEERA BINTI NORAZILAN | 2311120 | UI/UX & Transaction Management Developer |
-| 2 | [Member 2 Name] | [Matric Number] | Dashboard & Financial Analytics Developer |
+| 2 | TUAN AMNI BINTI TUAN ISMAIL | 2316232 | Dashboard & Financial Analytics Developer |
 | 3 | [Member 3 Name] | [Matric Number] | Authentication & Database Developer |
 
 ### Task Division
