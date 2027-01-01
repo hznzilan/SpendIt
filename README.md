@@ -7,7 +7,7 @@
 |---|---|---|---|
 | 1 | HANI ZAFEERA BINTI NORAZILAN | 2311120 | UI/UX & Transaction Management Developer |
 | 2 | TUAN AMNI BINTI TUAN ISMAIL | 2316232 | Dashboard & Financial Analytics Developer |
-| 3 | [Member 3 Name] | [Matric Number] | Authentication & Database Developer |
+| 3 | NOOR SHEEREEN IMAN BINTI ZAINAL ABIDIN | 2315342 | Authentication & Database Developer |
 
 ### Task Division
 
@@ -15,7 +15,7 @@
 |---|---|---|
 | HANI ZAFEERA | Income & Expense Management, Transaction History | App theme and shared widgets; add, edit and delete transactions; form validation; transaction list, search and filters |
 | TUAN AMNI BINTI TUAN ISMAIL | Financial Dashboard, Financial Analytics & Reports | Balance and totals; recent transactions; charts and monthly summaries; PDF report export |
-| [Member 3 Name] | User Authentication, Monthly Budget Management | Firebase setup; registration, login and logout; profile screen; Firestore structure and security rules; budget limits and warnings; named routes |
+| NOOR SHEEREEN IMAN BINTI ZAINAL ABIDIN | User Authentication, Monthly Budget Management | Firebase setup; registration, login and logout; profile screen; Firestore structure and security rules; budget limits and warnings; named routes |
 
 All members will test their own modules, commit their own code regularly and contribute to the documentation.
 
